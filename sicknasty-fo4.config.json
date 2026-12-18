@@ -1,0 +1,12 @@
+{
+  "profile": "sicknasty-fo4",
+  "owner": "kcissicknasty",
+  "game": "Fallout4",
+  "category": "runtime_perf",
+  "target": "papyrus",
+  "paths": {
+    "fo4_root_env": "LIBNASTY_FO4_ROOT",
+    "mo2_root_env": "LIBNASTY_MO2_ROOT",
+    "outputs_env": "LIBNASTY_OUTPUTS_ROOT"
+  }
+}
